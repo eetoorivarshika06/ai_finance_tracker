@@ -7,11 +7,6 @@
 
 A full-stack personal finance application that helps users track income and expenses, manage budgets, visualize cash flow, and receive AI-powered financial insights. Built with the MERN stack and a modern React dashboard inspired by premium fintech products.
 
-## Live Demo
-
-🔗 Live Demo: [Coming soon]
-
-The application has not been deployed yet.
 
 ---
 
